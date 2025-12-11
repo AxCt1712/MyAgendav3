@@ -10,4 +10,6 @@ import java.time.LocalDate;
 @Getter @Setter
 public class Calendario extends BaseEntity {
     private LocalDate fecha;
+
+    //hoola
 }
