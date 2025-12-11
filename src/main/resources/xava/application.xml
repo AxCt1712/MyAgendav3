@@ -1,0 +1,43 @@
+<?xml version = "1.0" encoding = "ISO-8859-1"?>
+
+<!DOCTYPE application SYSTEM "dtds/application.dtd">
+
+<application name="MyAgendaV3">
+
+	<!--
+	A default module for each entity is assumed with the
+	controllers on <default-module/>
+	-->
+	<default-module>
+		<controller name="Typical"/>
+	</default-module>
+
+	<!--
+	You can define additional modules, for example:
+	<module name="OnlyReadTeacher">
+		<model name="Teacher"/>
+		<controller name="Print"/>
+	</module>
+	-->
+    <module name="Nota">
+        <model name="Nota"/>
+        <controller name="Typical"/>
+        <controller name="NotasController"/>  <!-- AQUI LO AGREGAS -->
+    </module>
+
+    <module name="Evento">
+        <model name="Evento"/>
+        <controller name="Typical"/>
+        <controller name="EventoController"/>   <!-- ? aquí vive tu botón -->
+    </module>
+
+    <module name="Tarea">
+        <model name="Tarea"/>
+        <controller name="Tarea"/>
+        <controller name="Typical"/>
+    </module>
+
+
+
+
+</application>

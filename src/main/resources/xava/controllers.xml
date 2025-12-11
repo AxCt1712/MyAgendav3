@@ -1,0 +1,79 @@
+﻿<?xml version = "1.0" encoding = "ISO-8859-1"?>
+
+<!DOCTYPE controllers SYSTEM "dtds/controllers.dtd">
+
+<!-- 
+Controllers doc: 
+https://www.openxava.org/OpenXavaDoc/docs/controllers_en.html
+
+Default controllers included in OpenXava (you can extend from them):
+https://github.com/openxava/openxava/blob/master/openxava/src/main/resources/xava/default-controllers.xml
+ 
+Examples of controllers (from test application):
+https://github.com/openxava/openxava/blob/master/openxavatest/src/main/resources/xava/controllers.xml
+-->
+
+<controllers>
+    
+    <!-- Environment variable:
+    <env-var name="MyAgendaV3_DEFAULT_YEAR" value="2015"/> 
+    -->
+    
+    <!-- Session object:
+    <object name="MyAgendaV3_activeYear" class="java.lang.Integer" value="2015" 
+    	    scope="global"/>    
+    -->
+    
+    <!-- Controller:
+    <controller name="Teacher">
+    	<extends controller="Typical"/>
+    	<action name="new" icon="plus-box-multiple" keystroke="Control N"
+        	class="org.example.MyAgendaV3.org.example.MyAgendaV3.actions.CreateTeacher">
+    	</action>
+	</controller>    
+    -->
+
+    <controller name="SignIn">
+        <action name="init" on-init="true" hidden="true"
+                class="com.openxava.naviox.actions.InitSignInAction"/>
+        <action name="signIn"
+                class="org.example.MyAgendaV3.actions.SignInAction"/>
+    </controller>
+
+    <controller name="TareaController">
+        <action name="generarHistorial"
+                class="org.example.MyAgendaV3.actions.GenerarHistorialAction"
+                icon="history"
+                mode="detail"/>
+    </controller>
+
+    <controller name="EventoController">
+
+        <action name="crearNotaRapida"
+                class="org.example.MyAgendaV3.actions.CrearNotaRapidaAction"
+                icon="note"
+                mode="detail"
+        />
+    </controller>
+    <controller name="Tarea">
+        <action name="marcarPendiente"
+                class="org.example.MyAgendaV3.actions.MarcarPendienteAction"
+                icon="alert-circle"/>
+
+        <action name="marcarEnProceso"
+                class="org.example.MyAgendaV3.actions.MarcarEnProcesoAction"
+                icon="progress-upload"/>
+
+        <action name="marcarRealizada"
+                class="org.example.MyAgendaV3.actions.MarcarRealizadaAction"
+                icon="check-circle"/>
+    </controller>
+
+
+
+
+
+
+</controllers>
+
+
